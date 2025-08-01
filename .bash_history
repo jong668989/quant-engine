@@ -1243,3 +1243,18 @@ chmod +x ~/MidasQuant/strategy.py
 python3 ~/MidasQuant/strategy.py
 https://github.com/jong668989/quant-engine
 git clone https://github.com/jong668989/quant-engine.git
+# 1. Point your local folder at the new GitHub repo
+git init
+git add .
+git commit -m "Initial import of quant-engine code"
+# 2. Add the new GitHub URL as “origin” and push
+git remote add origin https://github.com/jong668989/quant-engine.git
+git branch -M main
+git push -u origin main
+git config --global user.name "Jong Ming"
+git config --global user.email "jongmingyew@gmail.com"
+[200~git add .
+git add .
+git commit -m "Initial import of quant-engine code"
+git branch -M main
+git push -u origin main
